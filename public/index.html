@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Char Dham Yatra — Sacred Himalayan Pilgrimage</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Cinzel:wght@400;600;700&family=Noto+Serif+Devanagari:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="/styles.css"/>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-logo">🕉️ <span>Char</span>Dham<span>Yatra</span></div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#dhams">The Dhams</a></li>
+    <li><a href="#packages">Packages</a></li>
+    <li><a href="#journey">Itinerary</a></li>
+    <li><a href="#booking" class="nav-cta">Book Now</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- PARTICLES -->
+<div class="particles" id="particles"></div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-devanagari">ॐ नमः शिवाय • जय माँ गंगे</div>
+    <h1 class="hero-title">
+      Char Dham
+      <em>Sacred Pilgrimage</em>
+    </h1>
+    <p class="hero-subtitle">Journey through the four divine abodes nestled in the Himalayan embrace — where mortal feet tread the paths of the gods</p>
+    <div class="hero-actions">
+      <a href="#packages" class="btn-primary">Explore Packages</a>
+      <a href="#dhams" class="btn-outline">Discover the Dhams</a>
+    </div>
+  </div>
+  <div class="hero-scroll">Scroll</div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="stat-item">
+    <div class="stat-num" id="cnt-yatris">0</div>
+    <div class="stat-label">Pilgrims Guided</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">12+</div>
+    <div class="stat-label">Years of Service</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">4</div>
+    <div class="stat-label">Sacred Dhams</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">4.9★</div>
+    <div class="stat-label">Pilgrim Rating</div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual">
+        <div class="about-badge">
+          <span class="about-badge-num">25+</span>
+          <span class="about-badge-text">years of devotion</span>
+        </div>
+        <img src="pexels-rajesh-s-balouria-1289088-15017640.jpg" alt="Himalayan temple" class="about-img-main" onerror="this.style.background='linear-gradient(135deg,#8B5E3C,#2C1810)'"/>
+        <img src="pexels-shayantan-chanda-532646409-16786632.jpg" alt="Pilgrims" class="about-img-accent" onerror="this.style.background='linear-gradient(135deg,#5C3317,#E8621A)'"/>
+      </div>
+      <div class="about-text">
+        <span class="section-tag">Sacred Journey</span>
+        <h2 class="section-title">The Holiest Pilgrimage in India</h2>
+        <p class="section-lead">Char Dham — four sacred shrines cradled in the Garhwal Himalayas of Uttarakhand — represent the ultimate spiritual journey for devout Hindus.</p>
+        <p style="margin-top:16px;color:var(--earthy);line-height:1.8;font-size:0.9rem;">Comprising Yamunotri, Gangotri, Kedarnath, and Badrinath, this divine circuit spans some of India's most breathtaking mountain landscapes. Pilgrims have traversed these paths for millennia seeking moksha — liberation from the cycle of birth and death.</p>
+        <div class="about-features">
+          <div class="about-feat">
+            <div class="feat-icon">🏔️</div>
+            <div><div class="feat-title">Himalayan Terrain</div><div class="feat-desc">Altitudes from 1000m to 3,888m above sea level</div></div>
+          </div>
+          <div class="about-feat">
+            <div class="feat-icon">🛡️</div>
+            <div><div class="feat-title">Safe Passage</div><div class="feat-desc">Expert guides & emergency support throughout</div></div>
+          </div>
+          <div class="about-feat">
+            <div class="feat-icon">🏨</div>
+            <div><div class="feat-title">Curated Stays</div><div class="feat-desc">Handpicked accommodations on every route</div></div>
+          </div>
+          <div class="about-feat">
+            <div class="feat-icon">🙏</div>
+            <div><div class="feat-title">Spiritual Guide</div><div class="feat-desc">Knowledgeable pujaris for ritual assistance</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DHAMS -->
+<section id="dhams">
+  <div class="container">
+    <div class="dhams-header">
+      <span class="section-tag">The Four Abodes</span>
+      <h2 class="section-title">Discover Each Dham</h2>
+      <p class="section-lead">Each of the four sacred shrines holds its own divine significance, legend, and unique Himalayan landscape.</p>
+    </div>
+    <div class="dham-tabs">
+      <button class="dham-tab active" onclick="showDham(0,this)">Yamunotri</button>
+      <button class="dham-tab" onclick="showDham(1,this)">Gangotri</button>
+      <button class="dham-tab" onclick="showDham(2,this)">Kedarnath</button>
+      <button class="dham-tab" onclick="showDham(3,this)">Badrinath</button>
+    </div>
+    <div class="dham-panels">
+
+      <!-- YAMUNOTRI -->
+      <div class="dham-panel active" id="dham-0">
+        <div class="dham-card">
+          <div class="dham-img-wrap">
+            <img src="yamunotri.jpg" alt="Yamunotri" class="dham-img" onerror="this.style.background='linear-gradient(135deg,#2E6B8A,#2C1810)'"/>
+            <div class="dham-img-overlay"></div>
+            <div class="dham-elevation">🏔 3,293 m elevation</div>
+          </div>
+          <div class="dham-info">
+            <div class="dham-number">01 / 04 — First Dham</div>
+            <h3 class="dham-name">Yamunotri</h3>
+            <div class="dham-devanagari">यमुनोत्री</div>
+            <p class="dham-desc">The source of river Yamuna and the seat of Goddess Yamuna, nestled in the Garhwal Himalayas. The trek to the temple is a spiritual journey through dense forests and cascading waterfalls.</p>
+            <div class="dham-facts">
+              <div class="dham-fact"><div class="dham-fact-label">District</div><div class="dham-fact-val">Uttarkashi</div></div>
+              <div class="dham-fact"><div class="dham-fact-label">Open Season</div><div class="dham-fact-val">May – Nov</div></div>
+              <div class="dham-fact"><div class="dham-fact-label">Trek Distance</div><div class="dham-fact-val">6 km from Janki Chatti</div></div>
+              <div class="dham-fact"><div class="dham-fact-label">Famous For</div><div class="dham-fact-val">Surya Kund Hot Spring</div></div>
+            </div>
+            <div class="dham-best">
+              <span class="dham-tag">Hot Springs</span>
+              <span class="dham-tag">Glacier Views</span>
+              <span class="dham-tag">Divine Trek</span>
+            </div>
+            <a href="#booking" class="btn-primary" style="display:inline-block;font-size:0.82rem">Plan Your Visit →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- GANGOTRI -->
+      <div class="dham-panel" id="dham-1">
+        <div class="dham-card">
+          <div class="dham-img-wrap">
+            <img src="pexels-nitesh-rana-127148-15153050.jpg" alt="Gangotri" class="dham-img" onerror="this.style.background='linear-gradient(135deg,#6B7C5C,#2E6B8A)'"/>
+            <div class="dham-img-overlay"></div>
+            <div class="dham-elevation">🏔 3,048 m elevation</div>
+          </div>
+          <div class="dham-info">
+            <div class="dham-number">02 / 04 — Second Dham</div>
+            <h3 class="dham-name">Gangotri</h3>
+            <div class="dham-devanagari">गंगोत्री</div>
+            <p class="dham-desc">The origin of the sacred Ganga, where King Bhagirath meditated for millennia to bring the river from the heavens. The white granite temple stands as a beacon of devotion against the snowy peaks.</p>
+            <div class="dham-facts">
+              <div class="dham-fact"><div class="dham-fact-label">District</div><div class="dham-fact-val">Uttarkashi</div></div>
+              <div class="dham-fact"><div class="dham-fact-label">Open Season</div><div class="dham-fact-val">May – Nov</div></div>
+              <div class="dham-fact"><div class="dham-fact-label">Glacier</div><div class="dham-fact-val">Gaumukh (19 km)</div></div>
+              <div class="dham-fact"><div class="dham-fact-label">Famous For</div><div class="dham-fact-val">Origin of Ganga</div></div>
+            </div>
+            <div class="dham-best">
+              <span class="dham-tag">Sacred River</span>
+              <span class="dham-tag">Snow Peaks</span>
+              <span class="dham-tag">Gaumukh Trek</span>
+            </div>
+            <a href="#booking" class="btn-primary" style="display:inline-block;font-size:0.82rem">Plan Your Visit →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- KEDARNATH -->
+      <div class="dham-panel" id="dham-2">
+        <div class="dham-card">
+          <div class="dham-img-wrap">
+            <img src="pexels-shayantan-chanda-532646409-16786632.jpg" alt="Kedarnath" class="dham-img" onerror="this.style.background='linear-gradient(135deg,#8B5E3C,#2C1810)'"/>
+            <div class="dham-img-overlay"></div>
+            <div class="dham-elevation">🏔 3,583 m elevation</div>
+          </div>
+          <div class="dham-info">
+            <div class="dham-number">03 / 04 — Third Dham</div>
+            <h3 class="dham-name">Kedarnath</h3>
+            <div class="dham-devanagari">केदारनाथ</div>
+            <p class="dham-desc">One of the twelve Jyotirlingas and the most sacred of all Shiva temples. Standing resolute against fierce Himalayan winters, Kedarnath's ancient stone temple has witnessed devotion for over 1,200 years.</p>
+            <div class="dham-facts">
+              <div class="dham-fact"><div class="dham-fact-label">District</div><div class="dham-fact-val">Rudraprayag</div></div>
+              <div class="dham-fact"><div class="dham-fact-label">Open Season</div><div class="dham-fact-val">May – Nov</div></div>
+              <div class="dham-fact"><div class="dham-fact-label">Trek</div><div class="dham-fact-val">16 km from Gaurikund</div></div>
+              <div class="dham-fact"><div class="dham-fact-label">Famous For</div><div class="dham-fact-val">Jyotirlinga Shrine</div></div>
+            </div>
+            <div class="dham-best">
+              <span class="dham-tag">Jyotirlinga</span>
+              <span class="dham-tag">Chorabari Lake</span>
+              <span class="dham-tag">Helicopter Option</span>
+            </div>
+            <a href="#booking" class="btn-primary" style="display:inline-block;font-size:0.82rem">Plan Your Visit →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- BADRINATH -->
+      <div class="dham-panel" id="dham-3">
+        <div class="dham-card">
+          <div class="dham-img-wrap">
+            <img src="pexels-rajesh-s-balouria-1289088-15017640.jpg" alt="Badrinath" class="dham-img" onerror="this.style.background='linear-gradient(135deg,#E8621A,#5C3317)'"/>
+            <div class="dham-img-overlay"></div>
+            <div class="dham-elevation">🏔 3,133 m elevation</div>
+          </div>
+          <div class="dham-info">
+            <div class="dham-number">04 / 04 — Fourth Dham</div>
+            <h3 class="dham-name">Badrinath</h3>
+            <div class="dham-devanagari">बद्रीनाथ</div>
+            <p class="dham-desc">The abode of Lord Vishnu, Badrinath is the most visited of the four dhams. The striking temple with its colourful facade overlooking the Alaknanda river is a sight that stirs the soul of every pilgrim.</p>
+            <div class="dham-facts">
+              <div class="dham-fact"><div class="dham-fact-label">District</div><div class="dham-fact-val">Chamoli</div></div>
+              <div class="dham-fact"><div class="dham-fact-label">Open Season</div><div class="dham-fact-val">May – Nov</div></div>
+              <div class="dham-fact"><div class="dham-fact-label">Nearby</div><div class="dham-fact-val">Mana Village</div></div>
+              <div class="dham-fact"><div class="dham-fact-label">Famous For</div><div class="dham-fact-val">Lord Vishnu Temple</div></div>
+            </div>
+            <div class="dham-best">
+              <span class="dham-tag">Vishnu Temple</span>
+              <span class="dham-tag">Tapt Kund</span>
+              <span class="dham-tag">Valley of Flowers</span>
+            </div>
+            <a href="#booking" class="btn-primary" style="display:inline-block;font-size:0.82rem">Plan Your Visit →</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section id="packages">
+  <div class="container">
+    <div class="packages-header">
+      <span class="section-tag">Travel Packages</span>
+      <h2 class="section-title">Choose Your Sacred Journey</h2>
+      <p class="section-lead" style="margin:0 auto;">Carefully curated itineraries that blend spiritual experience with comfort, safety, and authenticity.</p>
+    </div>
+    <div class="packages-grid">
+      <div class="pkg-card">
+        <img src="pexels-shayantan-chanda-532646409-16786632.jpg" alt="Do Dham" class="pkg-img" onerror="this.style.background='linear-gradient(135deg,#6B7C5C,#2C1810)'"/>
+        <div class="pkg-body">
+          <div class="pkg-duration">7 Days / 6 Nights</div>
+          <h3 class="pkg-name">Do Dham Yatra</h3>
+          <p class="pkg-desc">Kedarnath & Badrinath — the two most celebrated dhams in a compact spiritual circuit.</p>
+          <ul class="pkg-includes">
+            <li>Kedarnath & Badrinath darshan</li>
+            <li>Accommodation (twin sharing)</li>
+            <li>All meals included</li>
+            <li>Private vehicle transfers</li>
+            <li>Experienced pilgrimage guide</li>
+          </ul>
+          <div class="pkg-price-row">
+            <div><div class="pkg-from">Starting from</div><div class="pkg-price">₹18,999</div><div class="pkg-per">per person</div></div>
+          </div>
+          <button class="btn-book" onclick="openBookingModal('Do Dham Yatra', '18,999')">Book This Package</button>
+        </div>
+      </div>
+
+      <div class="pkg-card featured">
+        <div class="pkg-badge">Most Popular</div>
+        <img src="pexels-rajesh-s-balouria-1289088-15017640.jpg" alt="Char Dham" class="pkg-img" onerror="this.style.background='linear-gradient(135deg,#E8621A,#2C1810)'"/>
+        <div class="pkg-body">
+          <div class="pkg-duration">12 Days / 11 Nights</div>
+          <h3 class="pkg-name">Char Dham Yatra</h3>
+          <p class="pkg-desc">The complete sacred circuit — Yamunotri, Gangotri, Kedarnath & Badrinath. The ultimate pilgrimage.</p>
+          <ul class="pkg-includes">
+            <li>All four dhams darshan</li>
+            <li>Premium accommodation</li>
+            <li>All meals + special prasad</li>
+            <li>Luxury vehicle transfers</li>
+            <li>Expert guide + pujari service</li>
+            <li>Travel insurance included</li>
+          </ul>
+          <div class="pkg-price-row">
+            <div><div class="pkg-from">Starting from</div><div class="pkg-price">₹32,999</div><div class="pkg-per">per person</div></div>
+          </div>
+          <button class="btn-book" onclick="openBookingModal('Char Dham Yatra (Complete)', '32,999')">Book This Package</button>
+        </div>
+      </div>
+
+      <div class="pkg-card">
+        <img src="pexels-nitesh-rana-127148-15153050.jpg" alt="Luxury Dham" class="pkg-img" onerror="this.style.background='linear-gradient(135deg,#D4A017,#5C3317)'"/>
+        <div class="pkg-body">
+          <div class="pkg-duration">14 Days / 13 Nights</div>
+          <h3 class="pkg-name">Luxury Char Dham</h3>
+          <p class="pkg-desc">Experience the divine in supreme comfort — helicopter transfers, luxury camps, and private darshan arrangements.</p>
+          <ul class="pkg-includes">
+            <li>Helicopter to Kedarnath</li>
+            <li>Luxury resort stays</li>
+            <li>Gourmet sattvic cuisine</li>
+            <li>VIP darshan at all dhams</li>
+            <li>Personal spiritual advisor</li>
+            <li>Full photography service</li>
+          </ul>
+          <div class="pkg-price-row">
+            <div><div class="pkg-from">Starting from</div><div class="pkg-price">₹78,999</div><div class="pkg-per">per person</div></div>
+          </div>
+          <button class="btn-book" onclick="openBookingModal('Luxury Char Dham', '78,999')">Book This Package</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY TIMELINE -->
+<section id="journey">
+  <div class="container">
+    <div class="journey-header">
+      <span class="section-tag" style="color:var(--gold)">Sample Itinerary</span>
+      <h2 class="section-title light">The 12-Day Sacred Circuit</h2>
+      <p class="section-lead light" style="margin:0 auto">A day-by-day glimpse of your transformative journey through the divine Himalayas.</p>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="tl-content">
+          <div class="tl-day">Day 1</div>
+          <div class="tl-title">Haridwar — The Gateway</div>
+          <div class="tl-desc">Arrive in the holy city of Haridwar. Attend the mesmerizing Ganga Aarti at Har Ki Pauri as the sun sets over the sacred ghats.</div>
+        </div>
+        <div class="tl-dot">1</div>
+        <div class="tl-empty"></div>
+      </div>
+      <div class="timeline-item">
+        <div class="tl-empty"></div>
+        <div class="tl-dot">2</div>
+        <div class="tl-content">
+          <div class="tl-day">Day 2-3</div>
+          <div class="tl-title">Yamunotri Dham</div>
+          <div class="tl-desc">Drive to Janki Chatti and trek through pine forests to Yamunotri. Take a holy dip in Surya Kund and seek blessings of Goddess Yamuna.</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="tl-content">
+          <div class="tl-day">Day 4-5</div>
+          <div class="tl-title">Gangotri Dham</div>
+          <div class="tl-desc">Journey to Gangotri, where the sacred Ganga descends from the Himalayas. Offer prayers at the temple as the river's eternal song fills the air.</div>
+        </div>
+        <div class="tl-dot">3</div>
+        <div class="tl-empty"></div>
+      </div>
+      <div class="timeline-item">
+        <div class="tl-empty"></div>
+        <div class="tl-dot">4</div>
+        <div class="tl-content">
+          <div class="tl-day">Day 6-8</div>
+          <div class="tl-title">Kedarnath Dham</div>
+          <div class="tl-desc">The most challenging and rewarding leg. Trek or take a helicopter to Kedarnath. Attend the early morning abhishek of the sacred Shiva lingam.</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="tl-content">
+          <div class="tl-day">Day 9-11</div>
+          <div class="tl-title">Badrinath Dham</div>
+          <div class="tl-desc">Drive through Joshimath to Badrinath. Bathe in the Tapt Kund thermal spring and receive Lord Vishnu's blessings at this final sacred abode.</div>
+        </div>
+        <div class="tl-dot">5</div>
+        <div class="tl-empty"></div>
+      </div>
+      <div class="timeline-item">
+        <div class="tl-empty"></div>
+        <div class="tl-dot">✓</div>
+        <div class="tl-content">
+          <div class="tl-day">Day 12</div>
+          <div class="tl-title">Return — Transformed</div>
+          <div class="tl-desc">Return to Rishikesh or Haridwar. Carry the blessings of the four dhams and the memories of a lifetime-defining spiritual journey.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="container">
+    <div class="gallery-header">
+      <span class="section-tag" style="color:var(--gold)">Visual Journey</span>
+      <h2 class="section-title light">Sacred Landscapes</h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="pexels-animesh-paul-150064-32513198.jpg" alt="Kedarnath" class="gallery-img" onerror="this.style.background='linear-gradient(135deg,#8B5E3C,#2C1810)'"/>
+        <div class="gallery-item-overlay"><span class="gallery-item-label">Kedarnath Temple</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="pexels-boni-10783023.jpg" alt="Pilgrims" class="gallery-img" onerror="this.style.background='linear-gradient(135deg,#6B7C5C,#2E6B8A)'"/>
+        <div class="gallery-item-overlay"><span class="gallery-item-label">Yatri on the Path</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="istockphoto-2210922717-612x612.jpg" alt="Mountain river" class="gallery-img" onerror="this.style.background='linear-gradient(135deg,#2E6B8A,#5C3317)'"/>
+        <div class="gallery-item-overlay"><span class="gallery-item-label">Sacred Rivers</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="pexels-nitesh-rana-127148-15153050.jpg" alt="Himalayan peaks" class="gallery-img" onerror="this.style.background='linear-gradient(135deg,#E8621A,#2C1810)'"/>
+        <div class="gallery-item-overlay"><span class="gallery-item-label">Himalayan Peaks</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="pexels-rajesh-s-balouria-1289088-15017640.jpg" alt="Temple" class="gallery-img" onerror="this.style.background='linear-gradient(135deg,#D4A017,#8B5E3C)'"/>
+        <div class="gallery-item-overlay"><span class="gallery-item-label">Temple Rituals</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="container">
+    <div class="testimonials-header">
+      <span class="section-tag">Pilgrim Stories</span>
+      <h2 class="section-title">Voices of the Yatra</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testi-card">
+        <div class="testi-quote">"</div>
+        <p class="testi-text">Standing at Kedarnath with snow all around and the temple bells ringing — nothing in my life has prepared me for that feeling. This team made every moment sacred.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">RK</div>
+          <div>
+            <div class="testi-stars">★★★★★</div>
+            <div class="testi-name">Rajesh Kumar</div>
+            <div class="testi-from">Mumbai, Maharashtra</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-quote">"</div>
+        <p class="testi-text">As senior citizens, we worried about the journey. The team arranged everything — ponies, porters, medical support. Our guide Suresh ji was like a son to us throughout.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">SP</div>
+          <div>
+            <div class="testi-stars">★★★★★</div>
+            <div class="testi-name">Sunita & Pramod Sharma</div>
+            <div class="testi-from">Jaipur, Rajasthan</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-quote">"</div>
+        <p class="testi-text">The Ganga aarti at Gangotri, the hike to Yamunotri, the breathtaking views at Badrinath — I found something I cannot name but will carry forever. Jai Shri Badri Vishal!</p>
+        <div class="testi-author">
+          <div class="testi-avatar">AP</div>
+          <div>
+            <div class="testi-stars">★★★★★</div>
+            <div class="testi-name">Ananya Pillai</div>
+            <div class="testi-from">Bengaluru, Karnataka</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking">
+  <div class="container">
+    <span class="section-tag">Begin Your Yatra</span>
+    <h2 class="section-title">Book Your Sacred Journey</h2>
+    <div class="booking-grid">
+      <div class="booking-form-wrap">
+        <h3 class="form-title">Booking Enquiry</h3>
+        <form id="bookingForm" onsubmit="submitBooking(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name *</label>
+              <input type="text" id="f-name" placeholder="Your full name" required/>
+            </div>
+            <div class="form-group">
+              <label>Phone Number *</label>
+              <input type="tel" id="f-phone" placeholder="+91 98765 43210" required/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email Address *</label>
+            <input type="email" id="f-email" placeholder="you@example.com" required/>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Package *</label>
+              <select id="f-package" required>
+                <option value="">Select Package</option>
+                <option>Do Dham Yatra (7D/6N) — ₹18,999</option>
+                <option>Char Dham Yatra (12D/11N) — ₹32,999</option>
+                <option>Luxury Char Dham (14D/13N) — ₹78,999</option>
+                <option>Luxury Char Dham (14D/13N) — ₹99,999</option>
+                <option>Custom Package</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>No. of Pilgrims *</label>
+              <select id="f-pilgrims" required>
+                <option>1</option>
+                <option>2</option>
+                <option>3-5</option>
+                <option>6-10</option>
+                <option>10+</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Departure Date *</label>
+              <input type="date" id="f-date" required/>
+            </div>
+            <div class="form-group">
+              <label>Departure City</label>
+              <input type="text" id="f-city" placeholder="Haridwar / Delhi / Dehradun"/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Special Requirements</label>
+            <textarea id="f-notes" placeholder="Senior citizen assistance, medical conditions, dietary preferences..."></textarea>
+          </div>
+          <button type="submit" class="form-submit">🙏 Submit Enquiry</button>
+          <div class="form-success" id="formSuccess">
+            <strong>Jai Badri Vishal! 🙏</strong><br>
+            Your enquiry has been received. Our team will contact you within 24 hours.
+            <div id="bookingRef" style="margin-top:8px;font-size:0.78rem;color:var(--earthy)"></div>
+          </div>
+        </form>
+      </div>
+
+      <!-- AI ASSISTANT -->
+      <div class="ai-panel">
+        <div class="ai-header">
+          <div class="ai-avatar">🕉️</div>
+          <div>
+            <div class="ai-name">Divya — Yatra Guide</div>
+            <div class="ai-status" id="ai-status">Ready to help plan your pilgrimage</div>
+          </div>
+        </div>
+        <div class="ai-suggestions">
+          <span class="ai-sugg" onclick="sendSugg(this)">Best time to visit?</span>
+          <span class="ai-sugg" onclick="sendSugg(this)">Physical fitness needed?</span>
+          <span class="ai-sugg" onclick="sendSugg(this)">What to pack?</span>
+          <span class="ai-sugg" onclick="sendSugg(this)">Helicopter options?</span>
+        </div>
+        <div class="ai-messages" id="aiMessages">
+          <div class="msg msg-bot">🙏 Namaste! I'm Divya, your Char Dham Yatra guide. Ask me anything about the pilgrimage — best season, physical preparation, what to expect at each dham, or help choosing the right package for you.</div>
+        </div>
+        <div class="msg msg-typing" id="typingMsg">Divya is thinking...</div>
+        <div class="ai-input-row">
+          <input class="ai-input" id="aiInput" type="text" placeholder="Ask anything about Char Dham Yatra..." onkeydown="if(event.key==='Enter') sendAI()"/>
+          <button class="ai-send" onclick="sendAI()">Send</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">🕉️ CharDham Yatra</div>
+        <p class="footer-tagline">Guiding pilgrims to the sacred Himalayan abodes for over 25 years. Every journey is a prayer, every step a blessing.</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <span style="background:rgba(255,255,255,0.07);color:rgba(253,246,227,0.6);padding:6px 14px;border-radius:100px;font-size:0.72rem;">📞 1800-XXX-XXXX</span>
+          <span style="background:rgba(255,255,255,0.07);color:rgba(253,246,227,0.6);padding:6px 14px;border-radius:100px;font-size:0.72rem;">✉️ <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="d5acb4a1a7b495b6bdb4a7b1bdb4b8fbbcbb">[email&#160;protected]</a></span>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Sacred Dhams</div>
+        <ul class="footer-links">
+          <li><a href="#dhams">Yamunotri</a></li>
+          <li><a href="#dhams">Gangotri</a></li>
+          <li><a href="#dhams">Kedarnath</a></li>
+          <li><a href="#dhams">Badrinath</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Packages</div>
+        <ul class="footer-links">
+          <li><a href="#packages">Do Dham Yatra</a></li>
+          <li><a href="#packages">Char Dham Yatra</a></li>
+          <li><a href="#packages">Luxury Dham</a></li>
+          <li><a href="#packages">Custom Package</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Information</div>
+        <ul class="footer-links">
+          <li><a href="#">Travel Guidelines</a></li>
+          <li><a href="#">Medical Advisory</a></li>
+          <li><a href="#">Packing Guide</a></li>
+          <li><a href="#">Cancellation Policy</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2025 Char Dham Yatra. All rights reserved. UTTARAKHAND TOURISM REGISTERED</span>
+      <span class="footer-mantra">ॐ नमः शिवाय 🙏</span>
+    </div>
+  </div>
+</footer>
+
+<!-- BOOKING MODAL -->
+<div class="modal-backdrop" id="bookingModal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">×</button>
+    <h3 class="modal-title" id="modal-pkg-name">Book Package</h3>
+    <p class="modal-sub" id="modal-pkg-price">Starting price per person</p>
+    <form onsubmit="submitModalBooking(event)">
+      <div class="form-group">
+        <label>Full Name *</label>
+        <input type="text" id="m-name" placeholder="Your name" required/>
+      </div>
+      <div class="form-group">
+        <label>Email *</label>
+        <input type="email" id="m-email" placeholder="you@email.com" required/>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Phone *</label>
+          <input type="tel" id="m-phone" placeholder="+91..." required/>
+        </div>
+        <div class="form-group">
+          <label>Pilgrims</label>
+          <select id="m-pilgrims">
+            <option>1</option><option>2</option><option>3-5</option><option>6+</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Travel Date *</label>
+        <input type="date" id="m-date" required/>
+      </div>
+      <button type="submit" class="form-submit" style="margin-top:4px">🙏 Confirm Enquiry</button>
+    </form>
+  </div>
+</div>
+
+<!-- ADMIN PANEL -->
+<a class="admin-trigger" href="/admin" target="_blank" title="Open Admin Dashboard">🔧 Admin</a>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+// ── PARTICLES ──
+(function(){
+  const container = document.getElementById('particles');
+  for(let i=0;i<40;i++){
+    const p = document.createElement('div');
+    p.className = 'particle';
+    p.style.cssText = `
+      left:${Math.random()*100}%;
+      animation-duration:${6+Math.random()*12}s;
+      animation-delay:${-Math.random()*15}s;
+      width:${1+Math.random()*3}px;
+      height:${1+Math.random()*3}px;
+      opacity:${0.3+Math.random()*0.5};
+    `;
+    container.appendChild(p);
+  }
+})();
+
+// ── COUNTER ──
+(function(){
+  let count = 0;
+  const target = 52400;
+  const el = document.getElementById('cnt-yatris');
+  const step = Math.ceil(target/60);
+  const timer = setInterval(()=>{
+    count = Math.min(count+step, target);
+    el.textContent = count.toLocaleString('en-IN')+'+';
+    if(count>=target) clearInterval(timer);
+  },30);
+})();
+
+// ── DHAM TABS ──
+function showDham(idx, btn) {
+  document.querySelectorAll('.dham-panel').forEach((p,i)=>{
+    p.classList.toggle('active', i===idx);
+  });
+  document.querySelectorAll('.dham-tab').forEach(t=>t.classList.remove('active'));
+  btn.classList.add('active');
+}
+
+// ── NAV SCROLL ──
+window.addEventListener('scroll',()=>{
+  const nav = document.getElementById('navbar');
+  nav.style.background = window.scrollY>50
+    ? 'rgba(44,24,16,0.97)'
+    : 'rgba(44,24,16,0.92)';
+});
+
+// ── HAMBURGER ──
+let menuOpen = false;
+function toggleMenu(){
+  menuOpen = !menuOpen;
+  const links = document.querySelector('.nav-links');
+  if(menuOpen){
+    links.style.cssText='display:flex;flex-direction:column;position:fixed;top:64px;left:0;right:0;background:rgba(44,24,16,0.98);padding:24px;gap:20px;z-index:999';
+  } else {
+    links.style.display='none';
+  }
+}
+
+
+// ── API BASE ──────────────────────────────────────────────────────────────────
+const API_BASE = ''; // same origin — empty string means relative URLs
+
+async function apiPost(path, body) {
+  const res = await fetch(API_BASE + path, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(body),
+  });
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.message || 'Request failed');
+  return data;
+}
+
+// ── LOAD PACKAGES FROM API ───────────────────────────────────────────────────
+async function loadPackages() {
+  try {
+    const { data } = await fetch('/api/packages').then(r => r.json());
+    if (!data?.length) return;
+    // Update package prices from DB
+    const priceMap = {};
+    data.forEach(p => { priceMap[p.slug] = p.price; });
+    document.querySelectorAll('.pkg-price').forEach(el => {
+      const card = el.closest('.pkg-card');
+      if (!card) return;
+      const slug = card.dataset.slug;
+      if (slug && priceMap[slug]) {
+        el.textContent = '₹' + priceMap[slug].toLocaleString('en-IN');
+      }
+    });
+  } catch { /* silently fail — hardcoded prices still show */ }
+}
+loadPackages();
+
+// ── BOOKING FORM (calls real API) ─────────────────────────────────────────────
+let isSubmitting = false;
+
+async function submitBooking(e) {
+  e.preventDefault();
+  if (isSubmitting) return;
+  isSubmitting = true;
+
+  const btn = document.querySelector('.form-submit');
+  const originalText = btn.textContent;
+  btn.textContent = '🙏 Submitting...';
+  btn.disabled = true;
+
+  const payload = {
+    name:         document.getElementById('f-name').value,
+    email:        document.getElementById('f-email').value,
+    phone:        document.getElementById('f-phone').value,
+    package_name: document.getElementById('f-package').value,
+    pilgrims:     document.getElementById('f-pilgrims').value,
+    travel_date:  document.getElementById('f-date').value,
+    city:         document.getElementById('f-city').value,
+    notes:        document.getElementById('f-notes').value,
+  };
+
+  try {
+    const { data } = await apiPost('/api/bookings', payload);
+    const successEl = document.getElementById('formSuccess');
+    const refEl     = document.getElementById('bookingRef');
+    successEl.style.display = 'block';
+    refEl.textContent = 'Booking Reference: ' + data.ref;
+    document.getElementById('bookingForm').reset();
+    setTimeout(() => { successEl.style.display = 'none'; }, 10000);
+  } catch (err) {
+    alert('❌ Could not submit booking: ' + err.message + '\n\nPlease call us at +91 98765 43210.');
+  } finally {
+    btn.textContent = originalText;
+    btn.disabled = false;
+    isSubmitting = false;
+  }
+}
+
+// ── BOOKING MODAL (calls real API) ────────────────────────────────────────────
+function openBookingModal(name, price) {
+  document.getElementById('modal-pkg-name').textContent = name;
+  document.getElementById('modal-pkg-price').textContent = '₹' + price + ' per person onwards';
+  document.getElementById('bookingModal').classList.add('open');
+}
+function closeModal() { document.getElementById('bookingModal').classList.remove('open'); }
+document.getElementById('bookingModal').addEventListener('click', function(e) {
+  if (e.target === this) closeModal();
+});
+
+async function submitModalBooking(e) {
+  e.preventDefault();
+  const btn = e.target.querySelector('button[type=submit]');
+  btn.textContent = '🙏 Submitting...';
+  btn.disabled = true;
+
+  const payload = {
+    name:         document.getElementById('m-name').value,
+    email:        document.getElementById('m-email') ? document.getElementById('m-email').value : '',
+    phone:        document.getElementById('m-phone').value,
+    package_name: document.getElementById('modal-pkg-name').textContent,
+    pilgrims:     document.getElementById('m-pilgrims').value,
+    travel_date:  document.getElementById('m-date').value,
+  };
+
+  // email is optional in modal — generate placeholder if empty
+  if (!payload.email) payload.email = payload.phone.replace(/\D/g,'') + '@pilgrim.chardham.in';
+
+  try {
+    const { data } = await apiPost('/api/bookings', payload);
+    closeModal();
+    // Show a nicer notification instead of alert
+    showToast('🙏 Jai Badri Vishal! Booking ref: ' + data.ref + ' — we will call you within 24 hours.');
+  } catch (err) {
+    alert('❌ ' + err.message);
+    btn.textContent = '🙏 Confirm Enquiry';
+    btn.disabled = false;
+  }
+}
+
+// ── TOAST NOTIFICATION ─────────────────────────────────────────────────────────
+function showToast(msg, duration = 8000) {
+  let toast = document.getElementById('site-toast');
+  if (!toast) {
+    toast = document.createElement('div');
+    toast.id = 'site-toast';
+    toast.style.cssText = `
+      position:fixed;bottom:28px;left:50%;transform:translateX(-50%);
+      background:#2C1810;color:#FDF6E3;padding:16px 28px;
+      border-radius:3px;border:1px solid #D4A017;
+      font-size:0.88rem;z-index:9999;box-shadow:0 8px 30px rgba(0,0,0,0.4);
+      max-width:90vw;text-align:center;line-height:1.5;
+      animation:toastIn 0.3s;
+    `;
+    document.head.insertAdjacentHTML('beforeend','<style>@keyframes toastIn{from{opacity:0;transform:translateX(-50%) translateY(10px)}to{opacity:1;transform:translateX(-50%) translateY(0)}}</style>');
+    document.body.appendChild(toast);
+  }
+  toast.textContent = msg;
+  toast.style.display = 'block';
+  clearTimeout(toast._timer);
+  toast._timer = setTimeout(() => { toast.style.display = 'none'; }, duration);
+}
+
+// ── ADMIN PANEL → redirect to /admin dashboard ────────────────────────────────
+// Replace old localStorage panel with link to real admin dashboard
+function toggleAdmin() {
+  window.open('/admin', '_blank');
+}
+
+// ── AI ASSISTANT (calls /api/ai/chat proxy) ───────────────────────────────────
+const chatHistory = [];
+
+async function sendAI() {
+  const input = document.getElementById('aiInput');
+  const msg = input.value.trim();
+  if (!msg) return;
+  input.value = '';
+  addMsg(msg, 'user');
+  chatHistory.push({ role: 'user', content: msg });
+  showTyping(true);
+  document.getElementById('ai-status').textContent = 'Thinking...';
+
+  try {
+    const { reply } = await apiPost('/api/ai/chat', { messages: chatHistory });
+    chatHistory.push({ role: 'assistant', content: reply });
+    showTyping(false);
+    addMsg(reply, 'bot');
+    document.getElementById('ai-status').textContent = 'Ready to help plan your pilgrimage';
+  } catch (err) {
+    showTyping(false);
+    addMsg('I apologise, there was a connection issue. Please call us directly on +91 98765 43210 for immediate assistance. 🙏', 'bot');
+    document.getElementById('ai-status').textContent = 'Offline — please call us';
+  }
+}
+
+function addMsg(text, type) {
+  const box = document.getElementById('aiMessages');
+  const div = document.createElement('div');
+  div.className = 'msg msg-' + type;
+  div.textContent = text;
+  box.appendChild(div);
+  box.scrollTop = box.scrollHeight;
+}
+
+function showTyping(show) {
+  const t = document.getElementById('typingMsg');
+  t.style.display = show ? 'block' : 'none';
+  if (show) {
+    document.getElementById('aiMessages').appendChild(t);
+    document.getElementById('aiMessages').scrollTop = 999999;
+  }
+}
+
+function sendSugg(el) {
+  document.getElementById('aiInput').value = el.textContent;
+  sendAI();
+}
+
+// ── RAZORPAY PAYMENT FLOW ─────────────────────────────────────────────────────
+async function initiatePayment(bookingRef) {
+  try {
+    showToast('⏳ Preparing your payment...');
+    const { order, key_id, booking, mock } = await apiPost('/api/payments/create-order', {
+      booking_ref: bookingRef,
+    });
+
+    if (mock) {
+      // Dev mode — simulate success
+      showToast('🧪 Mock payment mode — no real charges. Simulating success...');
+      setTimeout(async () => {
+        await apiPost('/api/payments/verify', {
+          razorpay_order_id:   order.id,
+          razorpay_payment_id: 'pay_mock_' + Date.now(),
+          razorpay_signature:  'mock_sig',
+          booking_ref:         bookingRef,
+        });
+        showToast('✅ Mock payment confirmed! Ref: ' + bookingRef);
+      }, 1500);
+      return;
+    }
+
+    // Real Razorpay checkout
+    const rzp = new Razorpay({
+      key:         key_id,
+      order_id:    order.id,
+      amount:      order.amount,
+      currency:    'INR',
+      name:        'Char Dham Yatra',
+      description: booking.package_name,
+      image:       '/logo.png',
+      prefill: {
+        name:    booking.name,
+        email:   booking.email,
+        contact: booking.phone,
+      },
+      theme: { color: '#E8621A' },
+      handler: async function(response) {
+        try {
+          await apiPost('/api/payments/verify', {
+            ...response,
+            booking_ref: bookingRef,
+          });
+          showToast('🙏 Jai Badri Vishal! Payment confirmed. Ref: ' + bookingRef);
+        } catch (err) {
+          showToast('❌ Payment verification failed. Please contact us.');
+        }
+      },
+    });
+    rzp.open();
+  } catch (err) {
+    showToast('❌ Payment error: ' + err.message);
+  }
+}
+
+// ── SCROLL ANIMATIONS ─────────────────────────────────────────────────────────
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.style.opacity = '1';
+      e.target.style.transform = 'translateY(0)';
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.pkg-card, .testi-card, .about-feat, .timeline-item').forEach(el => {
+  el.style.cssText = 'opacity:0;transform:translateY(20px);transition:opacity 0.6s,transform 0.6s';
+  observer.observe(el);
+});
+
+// Set min date
+const today = new Date().toISOString().split('T')[0];
+document.querySelectorAll('input[type=date]').forEach(i => i.min = today);
+</script>
+</body>
+</html>
